@@ -30,7 +30,7 @@ import java.util.Map;
                 ResponseStatusException ex) {
 
             return ResponseEntity
-                    .status(ex.getStatusCode())
+                    .status(ex.getStatus())
                     .body(Map.of("error", ex.getReason()));
         }
     }
